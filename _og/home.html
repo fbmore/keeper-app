@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<meta charset="UTF-8">
+<style>
+  * { box-sizing:border-box; margin:0; }
+  html { -webkit-font-smoothing:antialiased; }
+  body { width:1200px; height:630px; overflow:hidden; position:relative; background:#f5efe2; color:#1d2b27;
+    font-family:ui-serif, Georgia, serif; }
+  .copy { position:absolute; left:64px; top:60px; bottom:60px; width:460px; display:flex; flex-direction:column; justify-content:space-between; }
+  .brand { display:flex; align-items:center; gap:16px; font-size:38px; font-style:italic; }
+  .brand img { width:68px; height:68px; border-radius:16px; }
+  h1 { font-size:66px; line-height:1.06; font-weight:400; font-style:italic; letter-spacing:-.015em; text-wrap:balance; }
+  .lead { margin-top:22px; font-size:27px; line-height:1.35; color:#56655f; text-wrap:pretty; }
+  .facts { font-size:25px; line-height:1.4; color:#0d6f61; }
+  .ipad { position:absolute; left:556px; top:52px; width:596px; padding:14px; border-radius:44px; background:#15201c;
+    box-shadow:0 2px 6px rgb(29 43 39 / .16), 0 30px 70px rgb(29 43 39 / .24); }
+  .ipad img { display:block; width:100%; border-radius:30px; }
+</style>
+<div class="copy">
+  <div class="brand"><img src="../media/icon.png">Keeper</div>
+  <div>
+    <h1>{{headline}}</h1>
+    <p class="lead">{{lead}}</p>
+  </div>
+  <p class="facts">{{cta}}<br>{{price}}</p>
+</div>
+<div class="ipad"><img src="../media/ipad-map.jpg"></div>
